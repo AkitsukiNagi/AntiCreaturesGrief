@@ -3,6 +3,7 @@ package me.akitsuki.acg;
 import io.papermc.paper.command.brigadier.BasicCommand;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import org.jetbrains.annotations.NotNull;
+import org.jspecify.annotations.NonNull;
 
 import javax.annotation.Nullable;
 import java.util.Collection;
@@ -21,7 +22,7 @@ public abstract class BaseCommand implements BasicCommand {
     }
 
     @Override
-    public @NotNull Collection<String> suggest(@NotNull CommandSourceStack source, @NotNull String[] args) {
+    public @NotNull Collection<String> suggest(@NotNull CommandSourceStack source, @NotNull String @NonNull [] args) {
         return List.of();
     }
 
