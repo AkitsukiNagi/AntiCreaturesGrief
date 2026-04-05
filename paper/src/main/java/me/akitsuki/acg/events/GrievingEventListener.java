@@ -1,7 +1,7 @@
-package me.akitsuki.antiCreaturesGrief.events;
+package me.akitsuki.acg.events;
 
-import me.akitsuki.antiCreaturesGrief.AntiCreaturesGrief;
-import me.akitsuki.antiCreaturesGrief.misc.Misc;
+import me.akitsuki.acg.AntiCreaturesGrief;
+import me.akitsuki.acg.misc.Misc;
 import org.bukkit.Material;
 import org.bukkit.block.Block;
 import org.bukkit.configuration.file.FileConfiguration;

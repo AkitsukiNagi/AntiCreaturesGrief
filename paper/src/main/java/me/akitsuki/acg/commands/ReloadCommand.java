@@ -1,8 +1,8 @@
-package me.akitsuki.antiCreaturesGrief.commands;
+package me.akitsuki.acg.commands;
 
 import io.papermc.paper.command.brigadier.CommandSourceStack;
-import me.akitsuki.antiCreaturesGrief.AntiCreaturesGrief;
-import me.akitsuki.antiCreaturesGrief.BaseCommand;
+import me.akitsuki.acg.AntiCreaturesGrief;
+import me.akitsuki.acg.BaseCommand;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.jetbrains.annotations.NotNull;

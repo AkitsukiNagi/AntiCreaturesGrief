@@ -1,1 +1,5 @@
 rootProject.name = 'AntiCreaturesGrief'
+
+// include 'common'
+include 'paper'
+include 'neoforge'

@@ -1,0 +1,7 @@
+name: AntiCreaturesGrief
+version: '${version}'
+main: me.akitsuki.acg.AntiCreaturesGrief
+api-version: '1.21'
+prefix: "[${name}]"
+authors: [ "${authors}" ]
+description: Configurable anti creatures grieving plugin.

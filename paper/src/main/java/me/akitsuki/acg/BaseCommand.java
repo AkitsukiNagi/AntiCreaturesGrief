@@ -1,4 +1,4 @@
-package me.akitsuki.antiCreaturesGrief;
+package me.akitsuki.acg;
 
 import io.papermc.paper.command.brigadier.BasicCommand;
 import io.papermc.paper.command.brigadier.CommandSourceStack;

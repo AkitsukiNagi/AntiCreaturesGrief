@@ -1,4 +1,4 @@
-package me.akitsuki.antiCreaturesGrief.misc;
+package me.akitsuki.acg.misc;
 
 import org.bukkit.Material;
 import org.bukkit.entity.EntityType;

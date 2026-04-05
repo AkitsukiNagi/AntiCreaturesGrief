@@ -1,7 +1,0 @@
-name: AntiCreaturesGrief
-version: '1.0'
-main: me.akitsuki.antiCreaturesGrief.AntiCreaturesGrief
-api-version: '1.21'
-prefix: [ AntiCreaturesGrief ]
-authors: [ 秋月ナギ ]
-description: Configurable anti creatures grieving plugin.

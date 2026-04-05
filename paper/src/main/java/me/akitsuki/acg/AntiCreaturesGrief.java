@@ -1,9 +1,9 @@
-package me.akitsuki.antiCreaturesGrief;
+package me.akitsuki.acg;
 
 import io.papermc.paper.command.brigadier.Commands;
 import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
-import me.akitsuki.antiCreaturesGrief.commands.ReloadCommand;
-import me.akitsuki.antiCreaturesGrief.events.GrievingEventListener;
+import me.akitsuki.acg.commands.ReloadCommand;
+import me.akitsuki.acg.events.GrievingEventListener;
 import org.bukkit.plugin.java.JavaPlugin;
 
 import java.util.logging.Level;

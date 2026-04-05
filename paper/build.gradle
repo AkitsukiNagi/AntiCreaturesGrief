@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+    id("xyz.jpenilla.run-paper") version "2.3.1"
+}
+
+dependencies {
+//    implementation rootProject(":common")
+
+    compileOnly("io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT")
+}
+
+base {
+    archivesName = "$rootProject.Name-Paper"
+}
+
+tasks {
+    runServer {
+        minecraftVersion("1.21.4")
+    }
+}
+
+processResources {
+    def props = [
+            version: rootProject.version,
+            name: rootProject.Name,
+            authors: rootProject.Authors,
+    ]
+    inputs.properties props
+    filteringCharset 'UTF-8'
+    filesMatching('paper-plugin.yml') {
+        expand props
+    }
+}
